@@ -31,20 +31,20 @@ def level_1():
         computer_location = random.choice(locations_to_hide)
         if user_location in locations_to_hide and user_location != computer_location:
             if count == 4:
-                print(f"Perfect!!!✅✅✅ \nYou were unspotted by the search squad.\nSearch Squad Location: "
+                print(f"Perfect!!! \nYou were unspotted by the search squad.\nSearch Squad Location: "
                       f"{dictionary_location[computer_location]}\nYour Location: {dictionary_location[user_location]}")
                 print()
                 count += 1
                 i += 1
             else:
-                print(f"Perfect!!!✅✅✅ \nYou were unspotted by the search squad.\nSearch Squad Location: "
+                print(f"Perfect!!! \nYou were unspotted by the search squad.\nSearch Squad Location: "
                       f"{dictionary_location[computer_location]}\nYour Location: {dictionary_location[user_location]}")
                 print("Pick another location you want to hide.")
                 print()
                 count += 1
                 i += 1
         elif user_location in locations_to_hide and user_location == computer_location:
-            print(f"You have been found❌❌❌\nYour Hiding Location: {dictionary_location[user_location]}\n"
+            print(f"You have been found\nYour Hiding Location: {dictionary_location[user_location]}\n"
                   f"The Search Squad Location: {dictionary_location[computer_location]}")
             break
         else:
@@ -77,20 +77,20 @@ def level_2():
         computer_location = random.choice(locations_to_hide)
         if user_location in locations_to_hide and user_location != computer_location:
             if count == 4:
-                print(f"Perfect!!!✅✅✅ \nYou were unspotted by the search squad.\nSearch Squad Location: "
+                print(f"Perfect!!! \nYou were unspotted by the search squad.\nSearch Squad Location: "
                       f"{dictionary_location[computer_location]}\nYour Location: {dictionary_location[user_location]}")
                 print()
                 count += 1
                 i += 1
             else:
-                print(f"Perfect!!!✅✅✅ \nYou were unspotted by the search squad.\nSearch Squad Location: "
+                print(f"Perfect!!! \nYou were unspotted by the search squad.\nSearch Squad Location: "
                       f"{dictionary_location[computer_location]}\nYour Location: {dictionary_location[user_location]}")
                 print("Pick another location you want to hide.")
                 print()
                 count += 1
                 i += 1
         elif user_location in locations_to_hide and user_location == computer_location:
-            print(f"You have been found❌❌❌\nYour Hiding Location: {dictionary_location[user_location]}\n"
+            print(f"You have been found.\nYour Hiding Location: {dictionary_location[user_location]}\n"
                   f"The Search Squad Location: {dictionary_location[computer_location]}")
             break
 
@@ -122,20 +122,20 @@ def level_3():
         computer_location = random.choice(locations_to_hide)
         if user_location in locations_to_hide and user_location != computer_location:
             if count == 4:
-                print(f"Perfect!!!✅✅✅ \nYou were unspotted by the search squad.\nSearch Squad Location: "
+                print(f"Perfect!!! \nYou were unspotted by the search squad.\nSearch Squad Location: "
                       f"{dictionary_location[computer_location]}\nYour Location: {dictionary_location[user_location]}")
                 print()
                 count += 1
                 i += 1
             else:
-                print(f"Perfect!!!✅✅✅ \nYou were unspotted by the search squad.\nSearch Squad Location: "
+                print(f"Perfect!!! \nYou were unspotted by the search squad.\nSearch Squad Location: "
                       f"{dictionary_location[computer_location]}\nYour Location: {dictionary_location[user_location]}")
                 print("Pick another location you want to hide.")
                 print()
                 count += 1
                 i += 1
         elif user_location in locations_to_hide and user_location == computer_location:
-            print(f"You have been found❌❌❌\nYour hiding location: {dictionary_location[user_location]}\n"
+            print(f"You have been found.\nYour hiding location: {dictionary_location[user_location]}\n"
                   f"The Search Squad Location: {dictionary_location[computer_location]}")
             break
         else:
@@ -165,20 +165,20 @@ def level_4():
         computer_location = random.choice(locations_to_hide)
         if user_location in locations_to_hide and user_location != computer_location:
             if count == 4:
-                print(f"Perfect!!!✅✅✅ \nYou were unspotted by the search squad.\nSearch Squad Location: "
+                print(f"Perfect!!! \nYou were unspotted by the search squad.\nSearch Squad Location: "
                       f"{dictionary_location[computer_location]}\nYour Location: {dictionary_location[user_location]}")
                 print()
                 count += 1
                 i += 1
             else:
-                print(f"Perfect!!!✅✅✅ \nYou were unspotted by the search squad.\nSearch Squad Location: "
+                print(f"Perfect!!! \nYou were unspotted by the search squad.\nSearch Squad Location: "
                       f"{dictionary_location[computer_location]}\nYour Location: {dictionary_location[user_location]}")
                 print("Pick another location you want to hide.")
                 print()
                 count += 1
                 i += 1
         elif user_location in locations_to_hide and user_location == computer_location:
-            print(f"You have been found❌❌❌\nYour Hiding Location: {dictionary_location[user_location]}\n"
+            print(f"You have been found.\nYour Hiding Location: {dictionary_location[user_location]}\n"
                   f"The Search Squad location: {dictionary_location[computer_location]}")
             break
 
@@ -208,20 +208,20 @@ def level_5():
         computer_location = random.choice(locations_to_hide)
         if user_location in locations_to_hide and user_location != computer_location:
             if count == 4:
-                print(f"Perfect!!!✅✅✅ \nYou were unspotted by the search squad.\nSearch Squad Location: "
+                print(f"Perfect!!! \nYou were unspotted by the search squad.\nSearch Squad Location: "
                       f"{dictionary_location[computer_location]}\nYour Location: {dictionary_location[user_location]}")
                 print()
                 count += 1
                 i += 1
             else:
-                print(f"Perfect!!!✅✅✅ \nYou were unspotted by the search squad.\nSearch Squad Location: "
+                print(f"Perfect!!! \nYou were unspotted by the search squad.\nSearch Squad Location: "
                       f"{dictionary_location[computer_location]}\nYour Location: {dictionary_location[user_location]}")
                 print("Pick another location you want to hide.")
                 print()
                 count += 1
                 i += 1
         elif user_location in locations_to_hide and user_location == computer_location:
-            print(f"You have been found❌❌❌\nYour Hiding Location: {dictionary_location[user_location]}\n"
+            print(f"You have been found.\nYour Hiding Location: {dictionary_location[user_location]}\n"
                   f"The Search Squad Location: {dictionary_location[computer_location]}")
             break
 
